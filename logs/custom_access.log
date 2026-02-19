@@ -1,1 +1,8 @@
 1771492054.779      2 172.19.0.1 NONE_NONE/400 3539 - / HIER_NONE/- text/html
+1771492870.421  13418 172.19.0.1 TCP_TUNNEL/200 140652 CONNECT ai-sdk-resource.services.ai.azure.com:443 HIER_DIRECT/ai-sdk-resource.services.ai.azure.com -
+1771497591.385     17 172.19.0.1 TCP_DENIED/403 3430 GET http://127.0.0.1:8000/consumer/trigger? HIER_NONE/- text/html
+1771497842.513      1 172.19.0.1 TCP_DENIED/403 3448 GET http://127.0.0.1:8000/consumer/trigger-embedding HIER_NONE/- text/html
+1771497974.645  19820 172.19.0.1 TCP_TUNNEL/200 509892 CONNECT ai-sdk-resource.services.ai.azure.com:443 HIER_DIRECT/ai-sdk-resource.services.ai.azure.com -
+1771498102.781  16193 172.19.0.1 TCP_TUNNEL/200 408978 CONNECT ai-sdk-resource.services.ai.azure.com:443 HIER_DIRECT/ai-sdk-resource.services.ai.azure.com -
+1771499362.538  14376 172.19.0.1 TCP_TUNNEL/200 408976 CONNECT ai-sdk-resource.services.ai.azure.com:443 HIER_DIRECT/ai-sdk-resource.services.ai.azure.com -
+1771499436.017  10087 172.19.0.1 TCP_TUNNEL/200 207014 CONNECT ai-sdk-resource.services.ai.azure.com:443 HIER_DIRECT/ai-sdk-resource.services.ai.azure.com -
